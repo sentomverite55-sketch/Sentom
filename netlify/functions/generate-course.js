@@ -9,7 +9,7 @@ exports.handler = async (event) => {
   const level = String(input.level || "Débutant").slice(0, 40);
   const language = String(input.language || "fr").slice(0, 8);
   if (topic.length < 3) return json(400, { error: "Indiquez un sujet plus précis." });
-  const languageName = language === "ht" ? "créole haïtien" : language === "en" ? "anglais" : "français";
+  const languageName = ({ fr: "français", ht: "créole haïtien", en: "anglais", es: "espagnol" })[language] || "français";
   try {
     const response = await fetch("https://api.openai.com/v1/responses", {
       method: "POST",
