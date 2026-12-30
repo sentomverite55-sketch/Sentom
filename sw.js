@@ -1,5 +1,5 @@
-const CACHE = "sentom-v3";
-const CORE = ["/", "/index.html", "/manifest.webmanifest"];
+const CACHE = "sentom-v4";
+const CORE = ["/", "/index.html", "/manifest.webmanifest", "/icon.svg"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)));
   self.skipWaiting();
