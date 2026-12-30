@@ -6,7 +6,9 @@ Application web de formations avec intelligence artificielle.
 - Site responsive en français, créole haïtien, anglais et espagnol.
 - Catalogue de thèmes : compétences numériques, entrepreneuriat, marketing et vente.
 - Formules affichées : Découverte, Complète et Premium.
-- Génération de cours via une fonction Netlify et l'API OpenAI.
+- Génération de cours via une fonction Netlify et l'API OpenAI, si la clé est configurée.
+- Page d'état des six services et endpoint `/.netlify/functions/capabilities`.
+- Le formulaire indique clairement qu'il ne transmet pas encore les demandes. Les données personnelles ne sont plus sauvegardées dans le navigateur.
 - Manifest, icône SVG et service worker pour l'installation PWA.
 
 ## Configuration Netlify
@@ -22,3 +24,4 @@ Les comptes clients et abonnements réels nécessitent une base de données et u
 Le professeur vidéo nécessite un fournisseur d'avatar/voix et ses identifiants API.
 
 Ne pas afficher les plans comme payants tant que les paiements ne sont pas intégrés. Les demandes actuelles du formulaire sont stockées uniquement dans le navigateur de l'utilisateur.
+Voir `INTEGRATIONS.md` pour les accès et validations requis avant d'activer les paiements, les comptes clients et le présentateur Premium.
